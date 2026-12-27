@@ -39,7 +39,7 @@
 
 ## Instalación
 
-1. Descarga `Umbral-Setup-1.0.8.exe` desde [la última versión](https://github.com/KruckingMan/umbral-releases/releases/latest). Ocupa unos 400 MB.
+1. Descarga `Umbral-Setup-1.0.9.exe` desde [la última versión](https://github.com/KruckingMan/umbral-releases/releases/latest). Ocupa unos 400 MB.
 2. Ábrelo. Como la app no está firmada, Windows puede avisar: pulsa «Más información» y luego «Ejecutar de todas formas».
 3. Umbral se instala y se abre solo.
 
