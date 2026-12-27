@@ -1,0 +1,32 @@
+UMBRAL · AVISOS DE TERCEROS
+
+Umbral lleva dentro trabajo de otras personas. Aquí están sus autores y licencias.
+Los textos completos de las licencias de los programas están en la carpeta "licencias".
+
+COCHES (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)
+- "Porsche 911 with interior", de n.brizitskaya. Se usa en 911.glb y 911-gt3.glb.
+  https://sketchfab.com/3d-models/porsche-911-with-interior-877b1bc1739f4a2bb65d62fd7ffd9f75
+  Cambios: puerta cerrada, sin emblemas ni matrícula, materiales nuevos y luces diurnas. La versión GT3 añade alerón y faldón.
+- "FREE 1975 Porsche 911 (930) Turbo", de Lionsharp Studios. Se usa en 911-clasico.glb.
+  https://sketchfab.com/3d-models/free-1975-porsche-911-930-turbo-8568d9d14a994b9cae59499f0dbed21e
+  Cambios: sin emblemas, matrícula ni antena, y materiales nuevos.
+- "Car Concept", (c) 2024 Darmstadt Graphics Group GmbH, Eric Chadwick, a partir de un modelo CC0 de Unity Fan. Se usa en coche.glb.
+  https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+  Cambios: sin logotipos ni variantes, ruedas rectas, proporciones ajustadas y colores del proyecto.
+Las marcas y los diseños de los coches pertenecen a sus fabricantes. Umbral no tiene relación con ellos.
+
+TEXTURAS, CIELOS Y ÁRBOLES (CC0, dominio público)
+- Poly Haven, https://polyhaven.com/license
+- ambientCG, https://docs.ambientcg.com/license/
+
+PROGRAMAS Y LETRA
+- three.js, licencia MIT. https://threejs.org
+- Lucide (iconos), licencia ISC. https://lucide.dev
+- PDF.js, licencia Apache 2.0. https://mozilla.github.io/pdf.js/
+- Manrope (letra), SIL Open Font License 1.1. https://github.com/googlefonts/manrope
+- Electron, licencia MIT. Sus avisos están en LICENSE.electron.txt y LICENSES.chromium.html, en la carpeta del programa.
+- FFmpeg, versión N-92722-gf22fcd4483, licencia GPL 3. Umbral lo usa como programa aparte para crear los vídeos, sin modificarlo.
+  Código fuente de esa versión: https://github.com/FFmpeg/FFmpeg/tree/f22fcd4483
+  El programa procede del paquete @ffmpeg-installer/win32-x64 4.1.0: https://github.com/kribblo/node-ffmpeg-installer
+
+Blender no va incluido. Si lo tienes instalado, Umbral lo usa para las fotos realistas.
