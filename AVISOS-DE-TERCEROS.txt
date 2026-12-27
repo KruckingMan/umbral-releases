@@ -19,12 +19,16 @@ TEXTURAS, CIELOS Y ÁRBOLES (CC0, dominio público)
 - Poly Haven, https://polyhaven.com/license
 - ambientCG, https://docs.ambientcg.com/license/
 
+FOTOS DE ACABADOS Y CIUDAD DE NOCHE
+- Imágenes generadas con inteligencia artificial para Umbral.
+
 PROGRAMAS Y LETRA
 - three.js, licencia MIT. https://threejs.org
 - Lucide (iconos), licencia ISC. https://lucide.dev
 - PDF.js, licencia Apache 2.0. https://mozilla.github.io/pdf.js/
 - Manrope (letra), SIL Open Font License 1.1. https://github.com/googlefonts/manrope
 - Electron, licencia MIT. Sus avisos están en LICENSE.electron.txt y LICENSES.chromium.html, en la carpeta del programa.
+- electron-updater y las piezas que usa (js-yaml, semver, sax y otras), licencias MIT, ISC, BlueOak 1.0.0 y Python 2.0. https://www.electron.build
 - FFmpeg, versión N-92722-gf22fcd4483, licencia GPL 3. Umbral lo usa como programa aparte para crear los vídeos, sin modificarlo.
   Código fuente de esa versión: https://github.com/FFmpeg/FFmpeg/tree/f22fcd4483
   El programa procede del paquete @ffmpeg-installer/win32-x64 4.1.0: https://github.com/kribblo/node-ffmpeg-installer

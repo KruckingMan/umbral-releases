@@ -39,9 +39,11 @@
 
 ## Instalación
 
-1. Descarga `Umbral-Setup-1.0.9.exe` desde [la última versión](https://github.com/KruckingMan/umbral-releases/releases/latest). Ocupa unos 400 MB.
+1. Descarga `Umbral-Setup-1.1.0.exe` desde [la última versión](https://github.com/KruckingMan/umbral-releases/releases/latest). Ocupa unos 400 MB.
 2. Ábrelo. Como la app no está firmada, Windows puede avisar: pulsa «Más información» y luego «Ejecutar de todas formas».
 3. Umbral se instala y se abre solo.
+
+Desde la 1.1.0, Umbral avisa cuando hay una versión nueva y se actualiza desde la propia app. Si tienes la 1.0.9 o una anterior, instala esta a mano una vez: se pone encima y conserva tus casas.
 
 **Requisitos:** Windows de 64 bits. Para pasear por la casa con soltura conviene una tarjeta gráfica dedicada: por ahora solo se ha probado en un ordenador con Windows 11 y una RTX 3060 Ti.
 
@@ -50,6 +52,18 @@
 ## Tus casas
 
 Se guardan en tu ordenador, en la carpeta `Umbral-Proyectos` de tu usuario. Umbral no las sube a Internet.
+
+- Una casa eliminada va a la papelera y se puede recuperar.
+- Cada vez que guardas, se conserva la versión anterior.
+- Puedes guardar una copia de todas en un solo archivo, para llevarla a otro disco u ordenador.
+
+<p align="center">
+  <img src="capturas/tus-datos.png" alt="Papelera y copias de tus casas" width="700">
+</p>
+
+## Privacidad y condiciones
+
+Umbral no tiene cuentas, anuncios ni seguimiento. El programa solo se conecta a Internet para buscar y descargar versiones nuevas, y la búsqueda se puede apagar. Lee la [política de privacidad](PRIVACIDAD.md) y las [condiciones de uso](CONDICIONES-DE-USO.md).
 
 Las imágenes son orientativas y no sustituyen el proyecto de un arquitecto.
 
